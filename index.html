@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPES | Martial Arts Physical Education for Children</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-content">
+      <a href="#" data-i18n="ticker1">🥋 New Semester Enrollment Open - Limited Spots</a>
+      <span class="sep">|</span>
+      <a href="#" data-i18n="ticker2">🏆 6+ Years of Experience in Children's Physical Education</a>
+      <span class="sep">|</span>
+      <a href="#" data-i18n="ticker3">📍 Located at Vinhomes Central Park, Binh Thanh District, HCMC</a>
+      <span class="sep">|</span>
+      <a href="#" data-i18n="ticker4">🎓 20+ Professional Coaches & Martial Arts Masters</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <img src="images/logo.png" alt="IPES" class="logo-img">
+        <span class="logo-text">IPES</span>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#programs" data-i18n="nav_programs">Programs</a>
+        <a href="#stats" data-i18n="nav_why">Why Us</a>
+        <a href="#achievements" data-i18n="nav_results">Results</a>
+        <a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="#events" data-i18n="nav_events">Events</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-right">
+        <a href="#" class="lang active" data-lang="en">EN</a><span class="lang-sep">|</span><a href="#" class="lang" data-lang="vn">VN</a>
+        <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag" data-i18n="hero_tag">CHILDREN'S MARTIAL ARTS & PHYSICAL EDUCATION</p>
+    <h1 data-i18n="hero_title">Build Your Child's<br>Strength & Confidence.</h1>
+    <p class="hero-desc" data-i18n="hero_desc">Self-Defense · Vovinam · Height Growth · Kickboxing — Professional martial arts training for children at Vinhomes Central</p>
+    <div class="hero-cta">
+      <a href="#programs" class="btn btn-accent" data-i18n="hero_cta1">EXPLORE PROGRAMS</a>
+      <a href="#contact" class="btn btn-outline" data-i18n="hero_cta2">GET FREE CONSULTATION</a>
+    </div>
+  </div>
+  <!-- <div class="scroll-down" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" data-i18n="scroll">
+    Scroll<br>↓
+  </div> -->
+</section>
+
+<!-- Popup Modal -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close" onclick="document.getElementById('modal').classList.remove('show')">X</button>
+    <div class="modal-body">
+      <div class="modal-img"><img src="images/promo.png" alt="IPES Promo"></div>
+      <div class="modal-text">
+          <h3 data-i18n="modal_title">🥋 FREE ENTRANCE TEST + BOXING GLOVES</h3>
+          <p data-i18n="modal_p1">Register now and receive a FREE entrance test session plus a premium pair of boxing gloves worth 1,200,000 VNDl</p>
+          <p data-i18n="modal_p2">Only 168k per session. Suitable for preschool, primary, and secondary school students .</p>
+          <a href="#contact" class="btn btn-accent" data-i18n="modal_btn">GET CONSULTATION NOW</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <h2 class="section-title dark" data-i18n="about_title">ABOUT IPES</h2>
+      <p data-i18n="about_p1">IPES (Investment & Development in Physical Education Services) is a professional martial arts education company specializing in physical development for children. With 6+ years of experiment, we combine traditional martial arts with modern training methods to help children grow stronger, more confident, and more disciplined.</p>
+      <p data-i18n="about_p2">Our training facility is conveniently located at Vinhomes Central Park, Binh Thanh District - just 1 minute walk from the school gate. Parent don't need to rush to pick up their children; kids can walk to class with friends right after school.</p>
+    </div>
+    <div class="about-img"><img src="images/about.png" alt="IPES Training"></div>
+  </div>
+</section>
+
+<!-- Stats Grid -->
+<section class="stats" id="stats">
+  <div class="stats-grid">
+    <div class="stat-card img-card" style="grid-area:a"><img src="images/training-1.jpg" alt="Training" class="stat-img"></div>
+    <div class="stat-card info bg-dark" style="grid-area:b">
+      <p class="stat-label" data-i18n="stat1_label">Convenient Location</p>
+      <p><strong data-i18n="stat1_text">Only 1 minute from school gate to training room at Vinhomes Central Park</strong></p>
+    </div>
+    <div class="stat-card info bg-accent" style="grid-area:c">
+      <span class="stat-num" data-count="1008" data-suffix="+">0</span><small data-i18n="stat2_s1">Students Trained</small>
+      <span class="stat-num" data-count="16986">0</span><small data-i18n="stat2_s2">Teaching Sessions</small>
+    </div>
+    <div class="stat-card info bg-dark-alt" style="grid-area:d">
+      <p class="stat-label" data-i18n="stat3_label">Professional Coaching Team</p>
+      <p><strong data-i18n="stat3_text">20+ martial arts masters and coaches with international certifications and strong pedagogical skills</strong></p>
+    </div>
+    <div class="stat-card img-card" style="grid-area:e"><img src="images/training-2.jpg" alt="Training" class="stat-img"></div>
+    <div class="stat-card info bg-red" style="grid-area:f">
+      <p class="stat-label" data-i18n="stat4_label">Personalized Training</p>
+      <p><strong data-i18n="stat4_text">Coaches monitor each student's progress and tailor training methods for optimal results</strong></p>
+    </div>
+    <div class="stat-card img-card" style="grid-area:g"><img src="images/training-3.jpg" alt="Training" class="stat-img"></div>
+  </div>
+</section>
+
+<!-- Programs -->
+<section class="programs" id="programs">
+  <h2 class="section-title" data-i18n="prog_title">TRAINING PROGRAMS</h2>
+  <div class="program-slider-wrap">
+    <button class="carousel-arrow left" onclick="go((cur-1+slides.length)%slides.length)">&lsaquo;</button>
+    <div class="program-slider" id="programslider">
+    <div class="program-slide active">
+      <div class="program-text">
+        <h3 data-i18n="prog1_h">Self-Defense (Võ Tự vệ)</h3>
+        <p data-i18n="prog1_p">Helps children protect themselves in emergency situations and prevent school bullying. Builds physical strength, confidence, and develops patience, discipline, and focus.</p>
+        <a href="#contact" class="btn btn-accent" data-i18n="prog_btn">GET CONSULTATION</a>
+      </div>
+    <div class="program-img"><img src="images/prog-self-defense.jpg" alt="self-Defense"></div>
+  </div>
+  <div class="program-slide">
+      <div class="program-text">
+          <h3 data-i18n="prog2_h">Height Growth (Tăng Chieu Cao)</h3>
+          <p data-i18n="prog2_p">Combines exercises that stimulate cartilage joints and spinal vertebrae to support rapid height development. Improves posture and prevents spinal curvature.</p>
+          <a href="#contact" class="btn btn-accent" data-i18n="prog_btn">GET CONSULTATION</a>
+      </div>
+        <div class="program-img"><img src="images/prog-height.jpg" alt="Height Growth"></div>
+    </div>
+    <div class="program-slide">
+      <div class="program-text">
+        <h3 data-i18n="prog3_h">Vovinam</h3>
+        <p data-i18n="prog3_p">Develops self-defense skills, strengthens immunity, improves concentration and perseverance. Builds a spirit of sportsmanship, nobility, and solidarity among students.</p>
+        <a href="#contact" class="btn btn-accent" data-i18n="prog_btn">GET CONSULTATION</a>
+      </div>
+      <div class="program-img"><img src="images/prog-vovinam.jpg" alt="Vovinam"></div>
+    </div>
+    <div class="program-slide">
+      <div class="program-text">
+        <h3 data-i18n="prog4_h">Kickboxing</h3>
+        <p data-i18n="prog4_p">Combines punching, kicking techniques with continuous physical exercises to increase stamina and focus. Reduces body fat, prevents childhood obesity, and relieves stress after school.</p>
+        <a href="#contact" class="btn btn-accent" data-i18n="prog_btn">GET CONSULTATION</a>
+      </div>
+      <div class="program-img"><img src="images/prog-kickboxing.jpg" alt="Kickboxing"></div>
+    </div>
+  </div>
+    <button class="carousel-arrow right" onclick="go((cur+1)%slides.length)">&rsaquo;</button>
+  </div>
+  <div class="slider-dots" id="programDots"></div>
+</section>
+
+<!-- Achievements -->
+<section class="achievements" id="achievements">
+  <h2 class="section-title" data-i18n="ach_title">PROVEN RESULTS</h2>
+  <div class="ach-grid">
+    <div class="ach-item"><span class="ach-num" data-count="6" data-suffix="+">0</span><p data-i18n="ach1">Years of experience in children's physical educationc/p></div>
+    <div class="ach-item img"><img src="images/room-1.jpg" alt="Training Room" class="ach-img"></div>
+    <div class="ach-item"><span class="ach-num" data-count="20" data-suffix="+">0</span><p data-i18n="ach2">Professional martial arts masters and coaches</p></div>
+    <div class="ach-item"><span class="ach-num" data-count="16986">0</span><p data-i18n="ach3">Teaching sessions delivered</p></div>
+    <div class="ach-item img"><img src="images/room-2.jpg" alt="Training Room" class="ach-img"></div>
+    <div class="ach-item highlight"><span class="ach-num big" data-count="1008">0</span><p data-i18n="ach4">Students trained across all programs</p></div>
+    <div class="ach-item"><span class="ach-num" data-count="100" data-suffix="+">0</span><p data-i18n="ach5">Student awards and achievements in competitions</p></div>
+    <div class="ach-item img"><img src="images/room-3.jpg" alt="Training Room" class="ach-img"></div>
+    <div class="ach-item"><span class="ach-num" data-count="4">0</span><p data-i18n="ach6">Specialized programs: Self-Defense, Vovinam, Height Growth, Kickboxing</p></div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="news" id="testimonials">
+  <div class="section-header">
+    <h2 class="section-title" data-i18n="testimonials_title">STUDENT TESTIMONIALS</h2>
+    <div class="tab-nav">
+      <button class="tab active" data-i18n="tab_all">All</button>
+      <button class="tab" data-i18n="tab_students">Students</button>
+      <button class="tab" data-i18n="tab_parents">Parents</button>
+    </div>
+  </div>
+  <div class="news-carousel">
+    <button class="carousel-arrow left" onclick="slideNews(-1)">&lsaquo;</button>
+    <div class="news-track" id="newsTrack">
+      <div class="news-card">
+        <div class="news-img"><img src="images/student-1.jpg" alt="Bao Chấn"></div>
+        <div class="news-card-content">
+          <h4 data-i18n="test1_h">Bảo Chấn - Vovinam Class 246</h4>
+          <span class="news-date" data-i18n="test1_age">14 years old</span>
+          <p data-i18n="test1_p">"The training room here is comfortable, the teachers are very friendly and enthusiastic. I love the exercises because they make me better every day."</p>
+          <a href="#contact" class="news-link" data-i18n="enroll_now">ENROLL NOW &rarr;</a>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img"><img src="images/student-2.jpg" alt="An Tường"></div>
+        <div class="news-card-content">
+          <h4 data-i18n="test2_h">An Tường - Kickboxing Class 357</h4>
+          <span class="news-date" data-i18n="test2_age">13 years old</span>
+          <p data-i18n="test2_p">"IPES is completely different from other physical education centers. They regularly organize events creating a healthy and beneficial playground for students."</p>
+          <a href="#contact" class="news-link" data-i18n="enroll_now">ENROLL NOW &rarr;</a>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img"><img src="images/student-3.jpg" alt="Thái Binh"></div>
+        <div class="news-card-content">
+          <h4 data-i18n="test3_h">Thái Bình - Vovinam Class 246</h4>
+          <span class="news-date" data-i18n="test3_age">16 years old</span>
+          <p data-i18n="test3_p">"It's wonderful training self-defense at IPES Vietnam. All teachers are very friendly. Equipment is always in good condition, which enhances safety during training."</p>
+          <a href="#contact" class="news-link" data-i18n="enroll_now">ENROLL NOW &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-arrow right" onclick="slideNews(1)">&rsaquo;</button>
+  </div>
+</section>
+
+<!-- Events / Notable Projects -->
+<section class="events" id="events">
+  <div class="section-header">
+    <h2 class="section-title" data-i18n="events_title">NOTABLE PROJECTS</h2>
+    <div class="tab-nav">
+      <button class="tab active" data-i18n="tab_all">All</button>
+      <button class="tab" data-i18n="tab competitions">Competitions</button>
+      <button class="tab" data-i18n="tab_community">Community</button>
+    </div>
+  </div>
+  <div class="events-timeline">
+    <div class="event-item">
+      <div class="event-circle"><img src="images/event-1.jpg" alt="Event"></div>
+      <div class="event-dot"></div>
+      <span class="event-date">2024</span>
+      <p data-i18n="ev1">VOVINAM program & preschool event - 37 weeks</p>
+    </div>
+    <div class="event-item">
+      <div class="event-circle"><img src="images/event-2.jpg" alt="Event"></div>
+      <div class="event-dot"></div>
+      <span class="event-date">2024</span>
+      <p data-i18n="ev2">School-level Vovinam martial arts tournament</p>
+    </div>
+    <div class="event-item">
+      <div class="event-circle"><img src="images/event-3.jpg" alt="Event"></div>
+      <div class="event-dot"></div>
+      <span class="event-date">2024</span>
+      <p data-i18n="ev3">Self-defense demo & Kickboxing challenge at Albert Einstein Primary School</p>
+    </div>
+    <div class="event-item">
+      <div class="event-circle"><img src="images/training-1.jpg" alt="Event"></div>
+      <div class="event-dot"></div>
+      <span class="event-date">2024</span>
+      <p data-i18n="ev4">Charity martial arts club at Thi Nghe Parish (Binh Thanh) & Bac Ha Parish (District 10)</p>
+    </div>
+  </div>
+</section>
+
+<!-- Age Groups -->
+<section class="partners">
+  <div class="partners-inner">
+    <div class="partner-item"><div class="partner-logo" data-i18n="age1">🧒 Preschool<br><small data-i18n="age1_sub">Mầm non</small></div></div>
+    <div class="partner-item"><div class="partner-logo" data-i18n="age2">👦 Primary School<br><small data-i18n="age2_sub">Tiểu học</small></div></div>
+    <div class="partner-item"><div class="partner-logo" data-i18n="age3">🧑 Secondary School<br><small data-i18n="age3_sub">Trung học</small></div></div>
+  </div>
+</section>
+
+<!-- Learning Paths -->
+<section class="achievements" id="paths" style="background:var(--bg)">
+  <h2 class="section-title" data-i18n="paths_title">LEARNING PATHS</h2>
+  <div class="ach-grid" style="grid-template-columns:repeat(3,1fr)">
+    <div class="ach-item">
+      <span class="ach-num" style="font-size:36px;color:var(--accent)">01</span>
+      <h4 style="color:var(--white);margin:10px 0" data-i18n="path1_h">short-term (12-72 sessions)</h4>
+      <p data-i18n="path1_p">For children preparing for study abroad or relocation.</p>
+    </div>
+    <div class="ach-item">
+      <span class="ach-num" style="font-size:36px;color:var(--accent)">02</span>
+      <h4 style="color:var(--white);margin:10px e" data-i18n="path2_h">Medium-term (6 months - 1 year)</h4>
+      <p data-i18n="path2_p">For children who want advanced training and a solid foundation.</p>
+    </div>
+    <div class="ach-item">
+      <span class="ach-num" style="font-size:36px; color:var(--accent)">03</span>
+      <h4 style="color:var(--white);margin:10px e" data-i18n="path3_h">Long-term (1-5 years)</h4>
+      <p data-i18n="path3_p">For children who want a plade to socialize, make friends, and build long-term fitness .</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h3 data-i18n="footer_name">IPES EDUCATION</h3>
+      <p data-i18n="footer_desc">Investment & Development in Physical Education for Children</p>
+      <p data-i18n="footer_addr"> 📍 180/79 Nguyen Huu Canh, Ward 22, Binh Thanh District, HCMC</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_contact">Contact</h4>
+      <p>T: 0345 231 813</p>
+      <p>T: 0945 818 180</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social">
+        <a href="#">Facebook</a> . <a href="#">Instagram</a> . <a href="#">YouTube</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 IPES - Công ty TNHH Đầu tư và Phát triển Giáo dục IPES. All rights reserved.</div>
+</footer>
+
+<!-- Floating -->
+<div class="floating-btns">
+  <a href="#contact" class="float-btn reg" title="Get Consultation">🥋</a>
+  <button class="float-btn top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Top">&uarr;</button>
+  <a href="tel:0945818180" class="float-btn chat" title="Call Now">📞</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
